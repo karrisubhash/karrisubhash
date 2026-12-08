@@ -27,7 +27,7 @@
 |---|---|
 | **AI drone inspection platform** | Django + DRF + PostgreSQL backend with a YOLO inference pipeline that detects transmission-line defects (rust, loose and missing bolts) in drone imagery. I trained the custom YOLO models. The platform runs in production at APTRANSCO. |
 | **Inference pipeline** | Moved inference into modular DRF pipelines that serve detections behind REST endpoints. |
-| **Line-inspection field app** | Offline-first Flutter app with a Django REST backend for line engineers: an outbox and sync engine, offline sign-in, GPS tower maps, defect-criticality scoring, and Excel/PDF export. |
+| **Line-inspection field app** | Offline-first Flutter app with a Django REST backend for line engineers: an outbox and sync engine, offline sign-in, GPS tower maps, defect-criticality scoring, and Excel/PDF export. Live on Google Play as [CLEAR](https://play.google.com/store/apps/details?id=in.gov.aptransco.clear) with 100+ downloads. |
 | **Inspection dataset portal** | Django portal that collects, deduplicates (SHA-256), reviews and exports drone and field images as training datasets. |
 
 ## Featured projects
